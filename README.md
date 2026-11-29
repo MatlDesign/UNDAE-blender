@@ -1,0 +1,49 @@
+# Ecos para Blender
+
+![Ecos — amostra de relevo gerada por duas origens](ecos-capa.png)
+
+O Ecos é um add-on de texturização procedural desenvolvido para um trabalho de conclusão de curso (TCC) em Design de Produto.
+
+Desenhe nervuras sobre uma malha movendo pontos e curvas na Vista 3D. O Ecos transforma a distância a essas origens em relevo. Você pode unir as linhas de dois centros, cruzá-las, revelar o desenho pela linha do tempo e guardar a versão que quiser continuar editando.
+
+**[Baixar o instalador 1.0.2](https://github.com/MatlDesign/ecos-blender/raw/refs/heads/main/Ecos_1_0_2.zip)** · **[Consultar o manual de controles](MANUAL.md)**  
+Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos: **Yarae • Relevo de superfície**.
+
+## Seu primeiro relevo
+
+1. **Instale o ZIP.** No Blender, abra **Edit → Preferences → Add-ons**. No menu do canto superior direito, escolha **Install from Disk**, selecione o ZIP compactado e habilite o complemento.
+2. **Prepare uma superfície.** Em **Object Mode**, adicione um plano por **Add → Mesh → Plane**. Com o ponteiro sobre a Vista 3D, pressione **N** e abra a aba **Yarae**.
+3. **Gere a malha editável.** Em **Superfície de referência**, escolha o plano no campo **Malha**, mantenha **Subdivisão simples → Automática** e clique em **Gerar relevo**.
+4. **Escolha o gerador.** Em **Gerador e relevo**, selecione **Ecos por origens**. Abra **Origens e desenho dos ecos**, selecione o marcador e mova-o com **G**. O centro dos anéis acompanha o marcador.
+5. **Leia a superfície.** Orbite a vista para ver a altura das nervuras. Para abrir espaço entre elas, aumente **Espaçamento das ondas**. Para elevar o relevo, altere **Altura máxima**.
+
+![Uma origem se move e o centro das ondas acompanha seu percurso](ecos-origem.gif)
+
+## Experimente dois centros
+
+Posicione o cursor 3D em outro ponto do plano. Na lista de origens, clique em **+**. A nova origem herda o grupo da selecionada. Troque **Grupo desta origem** para um número diferente, por exemplo, grupo 1 para a primeira e 2 para a segunda. Agora alterne **Cruzar entre grupos**.
+
+![Comparação com o cruzamento desligado e ligado, mantendo as mesmas origens](ecos-grupos.png)
+
+Observe o meio da amostra. À esquerda, as linhas contornam a região de encontro. À direita, as duas famílias atravessam essa região. Para comparar a densidade mantendo os centros no lugar, altere apenas o espaçamento.
+
+![O espaçamento aumenta de 15 para 36,8 unidades do padrão](ecos-espacamento.gif)
+
+## Revele o desenho no tempo
+
+Em **Origens e desenho dos ecos**, desative **Ondas em movimento** para deixar as nervuras formadas no lugar. Clique em **Reiniciar expansao** e, no painel **Animação**, em **Reproduzir / pausar**. Use **Congelar padrão** no instante desejado. **Guardar cópia estática** cria outra malha com o relevo daquele quadro.
+
+![A expansão parte de dois centros e ocupa progressivamente a superfície](ecos-expansao.gif)
+
+## Outros geradores e técnicas
+
+| Para fazer isto | Comece por aqui |
+| --- | --- |
+| Criar células, campos de Noise, cristas ou faixas | [Escolher o gerador](MANUAL.md#geradores) |
+| Fazer o relevo acompanhar uma curva aberta ou fechada | [Origens, grupos e curvas](MANUAL.md#origens) |
+| Restringir um cruzamento a uma região | [Volumes e curvatura](MANUAL.md#volumes) |
+| Puxar o Noise localmente ou revelar um traçado já desenhado | [Curvas de Noise e captura](MANUAL.md#noise) |
+| Pintar uma camada ou combinar dois relevos | [Máscaras e mescla](MANUAL.md#mascaras) |
+| Salvar uma configuração ou comparar quadros | [Animação, presets e cópia estática](MANUAL.md#salvar) |
+| Resolver um controle desabilitado ou um efeito que não aparece | [Diagnóstico rápido](MANUAL.md#diagnostico) |
+
