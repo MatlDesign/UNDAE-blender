@@ -23,9 +23,9 @@ Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos
 
 Posicione o cursor 3D em outro ponto do plano. Na lista de origens, clique em **+**. A nova origem herda o grupo da selecionada. Troque **Grupo desta origem** para um número diferente, por exemplo, grupo 1 para a primeira e 2 para a segunda. Agora alterne **Cruzar entre grupos**.
 
-![Comparação com o cruzamento desligado e ligado, mantendo as mesmas origens](ecos-grupos.png)
+![Dois centros fixos. Da esquerda para a direita: cruzamento desligado, ligado com arredondamento de 0,2 e ligado com arredondamento de 1,0](ecos-grupos.png)
 
-Observe o meio da amostra. À esquerda, as linhas contornam a região de encontro. À direita, as duas famílias atravessam essa região. Para comparar a densidade mantendo os centros no lugar, altere apenas o espaçamento.
+À esquerda, as nervuras contornam a região entre os centros. No meio, elas se cruzam. Para reproduzir a amostra da direita, mantenha **Cruzar entre grupos** ligado e aumente **Arredondamento entre grupos** de **0,2** para **1,0**. Observe como o encontro das nervuras fica mais arredondado. Para comparar a densidade mantendo os centros no lugar, altere apenas o espaçamento.
 
 ![O espaçamento aumenta de 15 para 36,8 unidades do padrão](ecos-espacamento.gif)
 
