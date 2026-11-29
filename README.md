@@ -23,7 +23,7 @@ Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos
 
 Posicione o cursor 3D em outro ponto do plano. Na lista de origens, clique em **+**. A nova origem herda o grupo da selecionada. Troque **Grupo desta origem** para um número diferente, por exemplo, grupo 1 para a primeira e 2 para a segunda. Agora alterne **Cruzar entre grupos**.
 
-![O mesmo plano com o cruzamento desligado, o cruzamento entre grupos e o cruzamento suavizado.](ecos-mesclagem.png)
+![O mesmo plano com o cruzamento desligado, o cruzamento entre grupos e o cruzamento suavizado.](https://raw.githubusercontent.com/MatlDesign/ecos-blender/aada2c6eeab4c076b476198b8bf79d0f64e0ec63/ecos-mesclagem.png)
 
 Com **Cruzar entre grupos** ligado, experimente duas configurações no mesmo plano:
 
