@@ -1,18 +1,20 @@
-# Ecos para Blender
+# UNDAE para Blender
 
-![Ecos — amostra de relevo gerada por duas origens](ecos-capa.png)
+![UNDAE — amostra de relevo gerada por duas origens](undae-capa.png)
 
-O Ecos é um add-on de texturização procedural desenvolvido para um trabalho de conclusão de curso (TCC) em Design de Produto.
+O UNDAE é um add-on de texturização procedural desenvolvido para um trabalho de conclusão de curso (TCC) em Design de Produto.
 
-Desenhe nervuras sobre uma malha movendo pontos e curvas na Vista 3D. O Ecos transforma a distância a essas origens em relevo. Você pode unir as linhas de dois centros, cruzá-las, revelar o desenho pela linha do tempo e guardar a versão que quiser continuar editando.
+Desenhe nervuras sobre uma malha movendo pontos e curvas na Vista 3D. O UNDAE transforma a distância a essas origens em relevo. Você pode unir as linhas de dois centros, cruzá-las, revelar o desenho pela linha do tempo e guardar a versão que quiser continuar editando.
 
-**[Baixar o instalador 1.0.2](https://github.com/MatlDesign/ecos-blender/raw/refs/heads/main/Ecos_1_0_2.zip)** · **[Consultar o manual de controles](MANUAL.md)**  
-Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos: **Yarae • Relevo de superfície**.
+**[Baixar o instalador 1.0.3](https://github.com/MatlDesign/UNDAE-blender/raw/refs/heads/main/UNDAE_1_0_3.zip)** · **[Consultar o manual de controles](MANUAL.md)**  
+Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos: **UNDAE**.
+
+Se você já usa a versão 1.0.2, desative o complemento anterior em **Preferences → Add-ons** antes de habilitar o **UNDAE**.
 
 ## Seu primeiro relevo
 
 1. **Instale o ZIP.** No Blender, abra **Edit → Preferences → Add-ons**. No menu do canto superior direito, escolha **Install from Disk**, selecione o ZIP compactado e habilite o complemento.
-2. **Prepare uma superfície.** Em **Object Mode**, adicione um plano por **Add → Mesh → Plane**. Com o ponteiro sobre a Vista 3D, pressione **N** e abra a aba **Yarae**.
+2. **Prepare uma superfície.** Em **Object Mode**, adicione um plano por **Add → Mesh → Plane**. Com o ponteiro sobre a Vista 3D, pressione **N** e abra a aba **UNDAE**.
 3. **Gere a malha editável.** Em **Superfície de referência**, escolha o plano no campo **Malha**, mantenha **Subdivisão simples → Automática** e clique em **Gerar relevo**.
 4. **Escolha o gerador.** Em **Gerador e relevo**, selecione **Ecos por origens**. Abra **Origens e desenho dos ecos**, selecione o marcador e mova-o com **G**. O centro dos anéis acompanha o marcador.
 5. **Leia a superfície.** Orbite a vista para ver a altura das nervuras. Para abrir espaço entre elas, aumente **Espaçamento das ondas**. Para elevar o relevo, altere **Altura máxima**.
@@ -23,7 +25,7 @@ Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos
 
 Posicione o cursor 3D em outro ponto do plano. Na lista de origens, clique em **+**. A nova origem herda o grupo da selecionada. Troque **Grupo desta origem** para um número diferente, por exemplo, grupo 1 para a primeira e 2 para a segunda. Agora alterne **Cruzar entre grupos**.
 
-![O mesmo plano com o cruzamento desligado, o cruzamento entre grupos e o cruzamento suavizado.](https://raw.githubusercontent.com/MatlDesign/ecos-blender/aada2c6eeab4c076b476198b8bf79d0f64e0ec63/ecos-mesclagem.png)
+![O mesmo plano com o cruzamento desligado, o cruzamento entre grupos e o cruzamento suavizado.](https://raw.githubusercontent.com/MatlDesign/UNDAE-blender/aada2c6eeab4c076b476198b8bf79d0f64e0ec63/ecos-mesclagem.png)
 
 Com **Cruzar entre grupos** ligado, experimente duas configurações no mesmo plano:
 

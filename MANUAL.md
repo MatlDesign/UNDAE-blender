@@ -1,8 +1,8 @@
-# Manual do Ecos 1.0.2
+# Manual do UNDAE 1.0.3
 
 [← Voltar à apresentação e instalação](README.md)
 
-O painel **Yarae** fica na barra lateral da Vista 3D. Comece por **Superfície de referência**. Depois de gerar um resultado, **Gerador e relevo** define o padrão principal. A escolha do gerador determina quais painéis de edição aparecem.
+O painel **UNDAE** fica na barra lateral da Vista 3D. Comece por **Superfície de referência**. Depois de gerar um resultado, **Gerador e relevo** define o padrão principal. A escolha do gerador determina quais painéis de edição aparecem.
 
 **Navegação:** [Superfície](#superficie) · [Geradores](#geradores) · [Origens](#origens) · [Volumes](#volumes) · [Noise e captura](#noise) · [Máscaras e mescla](#mascaras) · [Simulação](#simulacao) · [Animação e presets](#salvar) · [Diagnóstico](#diagnostico)
 
@@ -44,7 +44,7 @@ O painel **Yarae** fica na barra lateral da Vista 3D. Comece por **Superfície d
 
 **Usar um traçado como origem.** Clique em **Nova curva** para uma linha aberta ou **Novo anel** para um contorno fechado. Com a curva destacada, use **Editar pontos da curva**, mova os pontos ou alças com **G** e pressione **Tab** para sair da edição. As ondulações acompanham toda a curva. **Resolução da curva** regula a amostragem e **Suavização do campo das curvas** suaviza o relevo resultante. Para uma curva de uma única spline, **Curva fechada** liga as extremidades.
 
-**Importar uma curva desenhada.** Selecione na Vista 3D uma curva com pelo menos dois pontos e clique em **Usar curva selecionada**. O Ecos cria uma cópia independente como origem. Se houver um modificador que gere malha, use uma versão da curva que ainda conserve as splines.
+**Importar uma curva desenhada.** Selecione na Vista 3D uma curva com pelo menos dois pontos e clique em **Usar curva selecionada**. O UNDAE cria uma cópia independente como origem. Se houver um modificador que gere malha, use uma versão da curva que ainda conserve as splines.
 
 | Controle de desenho | O que observar |
 | --- | --- |
@@ -74,7 +74,7 @@ Nos volumes A/B, **Mistura local** e o arredondamento agem no encontro dentro da
 <a id="noise"></a>
 ## Curvas de Noise, puxadores e captura
 
-**Orientar as faixas.** Em **Curvas de Noise**, ative **Orientar as faixas**. Ajuste **Espaçamento das faixas**, **Curvatura das linhas** e **Rotação do fluxo (graus)**. Use **Suavizar linhas** para experimentar o exemplo de fluxo direcionado. **Restaurar linhas anteriores** recupera os ajustes guardados antes desse exemplo. **Usar perfil procedural** ativa o perfil alternativo fornecido na versão 1.0.2, cuja escala tem controle próprio.
+**Orientar as faixas.** Em **Curvas de Noise**, ative **Orientar as faixas**. Ajuste **Espaçamento das faixas**, **Curvatura das linhas** e **Rotação do fluxo (graus)**. Use **Suavizar linhas** para experimentar o exemplo de fluxo direcionado. **Restaurar linhas anteriores** recupera os ajustes guardados antes desse exemplo. **Usar perfil procedural** ativa o perfil alternativo fornecido na versão 1.0.3, cuja escala tem controle próprio.
 
 **Deslocar o campo inteiro.** Em **Puxadores e deslocamento do Noise**, **Deslocamento XYZ** altera a posição de amostragem. **Deslocamento por segundo** move essa amostragem ao longo do tempo. **Zerar deslocamento e velocidade** devolve os dois vetores a zero.
 
@@ -120,7 +120,7 @@ Escolha **Reaction Diffusion**, abra **Simulação de reação-difusão** e cliq
 | **Passo de tempo / Iterações por quadro** | Controlam o avanço da simulação. Mais iterações exigem mais processamento por quadro. |
 | **Concentração B mínima / Concentração B máxima** | Ajustam a faixa do campo que produz o relevo visível. |
 
-**Limitação da versão 1.0.2.** O botão **Carregar exemplo denso** chama uma rotina ausente do instalador. Para começar em uma malha própria, use **Inicializar reação-difusão** e os controles de sementes.
+**Limitação da versão 1.0.3.** O botão **Carregar exemplo denso** chama uma rotina ausente do instalador. Para começar em uma malha própria, use **Inicializar reação-difusão** e os controles de sementes.
 
 <a id="salvar"></a>
 ## Animação, presets e cópia estática
@@ -133,7 +133,7 @@ Escolha **Reaction Diffusion**, abra **Simulação de reação-difusão** e cliq
 | **Carregar exemplo do gerador** | Nos modos Voronoi e Noise, aplica um exemplo de parâmetros e volta ao quadro 1. Guarde um preset antes caso queira recuperar seu ajuste. |
 | **Salvar novo preset** | Em **Presets compartilhados**, escreva um **Nome** e salve. A lista pertence à cena e pode ser usada por outros resultados dessa mesma cena. Salve o arquivo do Blender para conservar os presets. |
 | **Carregar / Sobrescrever / −** | Selecione uma entrada. **Carregar** restaura seus parâmetros, origens e quadro salvo. **Sobrescrever** atualiza essa entrada com o ajuste atual. **−** remove a entrada selecionada. |
-| **Guardar cópia estática** | Cria uma malha com a geometria avaliada no quadro atual. A cópia começa oculta na viewport e no render. Abra a coleção **Yarae \| Cópias estáticas** no Outliner para exibi-la. |
+| **Guardar cópia estática** | Cria uma malha com a geometria avaliada no quadro atual. A cópia começa oculta na viewport e no render. Abra a coleção **UNDAE \| Cópias estáticas** no Outliner para exibi-la. |
 
 <a id="diagnostico"></a>
 ## Diagnóstico rápido
