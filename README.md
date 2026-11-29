@@ -23,12 +23,12 @@ Ambiente de teste: Blender 5.2.2 LTS para Windows. Nome na lista de complementos
 
 Posicione o cursor 3D em outro ponto do plano. Na lista de origens, clique em **+**. A nova origem herda o grupo da selecionada. Troque **Grupo desta origem** para um número diferente, por exemplo, grupo 1 para a primeira e 2 para a segunda. Agora alterne **Cruzar entre grupos**.
 
-![O mesmo plano com o cruzamento desligado, o cruzamento duro e a mesclagem suavizada. Abaixo, o mesmo encontro de nervuras ampliado nas duas versões com cruzamento ligado.](ecos-mesclagem.png)
+![O mesmo plano com o cruzamento desligado, o cruzamento entre grupos e o cruzamento suavizado.](ecos-mesclagem.png)
 
 Com **Cruzar entre grupos** ligado, experimente duas configurações no mesmo plano:
 
-- **Cruzamento duro** (centro). Deixe **Mistura do cruzamento** e **Arredondamento entre grupos** em **0,0**. No detalhe à esquerda, dá para seguir a quina onde as duas nervuras se encontram.
-- **Mesclagem suavizada** (direita). Mantenha o cruzamento ligado, aumente **Mistura do cruzamento** para **0,9** e **Arredondamento entre grupos** para **1,0**. No detalhe à direita, o mesmo encontro ganha uma transição curva.
+- **Cruzamento entre grupos** (centro). Deixe **Mistura do cruzamento** e **Arredondamento entre grupos** em **0,0**.
+- **Cruzamento suavizado** (direita). Mantenha o cruzamento ligado, aumente **Mistura do cruzamento** para **0,9** e **Arredondamento entre grupos** para **1,0**.
 
 Para comparar a densidade mantendo os centros no lugar, altere apenas o espaçamento.
 
